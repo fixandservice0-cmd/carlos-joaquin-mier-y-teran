@@ -1,0 +1,40 @@
+{
+  "configurado": false,
+  "titulo": "",
+  "nombre": "Carlos Joaquín Mier y Terán",
+  "especialidad": "Fisioterapeuta",
+  "lema": "Recupera el movimiento con terapia manual y ejercicio a tu ritmo.",
+  "acerca": "En la primera sesión mido cómo te mueves, reviso tus antecedentes y acordamos una meta concreta. Con eso armo un plan de terapia y ejercicio que ajustamos conforme avanzas.",
+  "cedula": "",
+  "aviso": "Si tuviste una caída o golpe fuerte, no puedes apoyar, o tienes fiebre, hinchazón repentina o pérdida de sensibilidad, acude primero a valoración médica.",
+  "foto": "",
+  "telefono": "",
+  "whatsapp": "",
+  "correo": "",
+  "direccion": "",
+  "mapa": "",
+  "redes": { "facebook": "", "instagram": "", "tiktok": "", "linkedin": "", "x": "", "youtube": "", "web": "" },
+  "banco": { "mostrar": true, "banco": "", "titular": "", "cuenta": "", "clabe": "", "tarjeta": "", "nota": "" },
+  "zonas": [
+    { "zona": "hombro", "nombre": "Hombro", "texto": "Molestia al alcanzar algo en alto, al vestirte o al dormir de ese lado." },
+    { "zona": "codo", "nombre": "Codo", "texto": "Dolor al cargar, girar la muñeca o repetir el mismo gesto en el trabajo o el deporte." },
+    { "zona": "cadera", "nombre": "Cadera", "texto": "Rigidez al subir escaleras, ponerte los zapatos o levantarte de una silla." },
+    { "zona": "rodilla", "nombre": "Rodilla", "texto": "Molestia al agacharte, bajar escaleras o volver a caminar después de una lesión o cirugía." }
+  ],
+  "servicios": [
+    { "nombre": "Valoración inicial", "descripcion": "Medición de movilidad y fuerza, antecedentes y meta de tratamiento." },
+    { "nombre": "Terapia manual", "descripcion": "Trabajo con las manos sobre músculos y articulaciones." },
+    { "nombre": "Ejercicio terapéutico", "descripcion": "Rutina guiada para recuperar fuerza, equilibrio y movilidad." },
+    { "nombre": "Rehabilitación de lesión o cirugía", "descripcion": "Regreso por etapas, de acuerdo con las indicaciones de tu médico." }
+  ],
+  "horario": {
+    "1": { "abierto": true, "de": "09:00", "a": "19:00" },
+    "2": { "abierto": true, "de": "09:00", "a": "19:00" },
+    "3": { "abierto": true, "de": "09:00", "a": "19:00" },
+    "4": { "abierto": true, "de": "09:00", "a": "19:00" },
+    "5": { "abierto": true, "de": "09:00", "a": "19:00" },
+    "6": { "abierto": true, "de": "09:00", "a": "14:00" },
+    "0": { "abierto": false, "de": "09:00", "a": "14:00" }
+  },
+  "citas": { "activo": true, "duracion": 60, "anticipacion": 2, "dias": 21, "bloqueadas": ["2026-12-25", "2027-01-01"], "agendaUrl": "" }
+}

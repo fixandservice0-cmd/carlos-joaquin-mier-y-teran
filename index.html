@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<title>Fisioterapeuta</title>
+<meta name="description" content="Fisioterapia y rehabilitación. Contacto, citas y datos para depósito.">
+<meta property="og:title" content="Fisioterapeuta: contacto y citas">
+<meta property="og:description" content="Fisioterapia y rehabilitación. Llama, escribe o agenda una cita.">
+<meta name="theme-color" content="#ffc21a">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="editor.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="cargando">
+
+<div class="previo" data-previo hidden>
+  <p>Perfil en preparación. Horario y servicios de ejemplo.</p>
+  <button type="button" data-acceso>Completar</button>
+</div>
+
+<header class="portada">
+  <div class="portada-texto">
+    <figure class="retrato" data-foto hidden><img alt=""></figure>
+    <h1 data-t="nombreCompleto">Carlos Joaquín Mier y Terán</h1>
+    <p class="especialidad" data-t="especialidad">Fisioterapeuta</p>
+    <p class="lema" data-t="lema"></p>
+  </div>
+  <div class="acciones">
+    <a class="boton principal" data-ir-citas href="#citas">Agendar cita</a>
+    <a class="boton" data-a="llamar" href="#">Llamar</a>
+    <a class="boton" data-a="whatsapp" href="#">WhatsApp</a>
+    <a class="boton" data-a="correo" href="#">Enviar correo</a>
+    <button class="boton" type="button" data-a="contacto">Guardar contacto</button>
+  </div>
+  <div class="figura-portada" data-figura="portada" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section class="mover" data-si-lista>
+    <div class="ancho">
+      <h2>¿Qué quieres volver a mover?</h2>
+      <p class="guia">Elige la articulación y desliza hasta donde llegas hoy.</p>
+      <div class="prueba">
+        <div class="articulaciones" data-lista="zonas">
+          <template>
+            <article>
+              <button type="button" class="zona" aria-pressed="false" data-c="nombre"></button>
+              <div class="zona-texto" hidden>
+                <p data-c="texto"></p>
+                <button type="button" class="boton" data-agendar>Agendar por esta molestia</button>
+              </div>
+            </article>
+          </template>
+        </div>
+        <div class="panel">
+          <div class="figura-prueba" data-figura="prueba" aria-hidden="true"></div>
+          <div class="lectura">
+            <p><output for="angulo" data-angulo></output> <span data-referencia></span></p>
+            <label for="angulo">Hasta donde llego hoy</label>
+            <input type="range" id="angulo" min="0" step="5">
+          </div>
+        </div>
+      </div>
+      <p class="nota">Referencias aproximadas en personas adultas. Sirven para orientar la consulta; no son un diagnóstico.</p>
+    </div>
+  </section>
+
+  <section class="servicios" data-si-lista>
+    <div class="ancho">
+      <h2>Tratamientos</h2>
+      <ul data-lista="servicios">
+        <template><li><h3 data-c="nombre"></h3><p data-c="descripcion"></p><button type="button" class="enlace" data-agendar>Agendar</button></li></template>
+      </ul>
+    </div>
+  </section>
+
+  <section class="citas" id="citas" data-citas>
+    <div class="ancho">
+      <h2>Agenda tu sesión</h2>
+      <div data-citas-form></div>
+    </div>
+  </section>
+
+  <section class="acerca" data-si>
+    <div class="ancho">
+      <h2>Cómo trabajo</h2>
+      <div>
+        <p class="parrafo" data-t="acerca"></p>
+        <p class="cedula" data-si>Cédula profesional <b data-t="cedula"></b></p>
+        <p class="aviso-salud" data-t="aviso"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="ancho columnas">
+      <div>
+        <h2>Consultorio</h2>
+        <dl data-horario></dl>
+        <p class="direccion" data-si><span data-t="direccion"></span></p>
+        <a class="boton mapa" data-a="mapa" href="#">Cómo llegar</a>
+      </div>
+      <div>
+        <div data-banco>
+          <h2>Datos para depósito</h2>
+          <dl data-banco-datos></dl>
+        </div>
+        <div class="bloque-redes" data-si-redes>
+          <h2>Redes sociales</h2>
+          <div class="redes" data-redes></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span data-t="nombreCompleto"></span>
+  <button type="button" class="enlace" data-a="compartir">Compartir perfil</button>
+  <button type="button" class="enlace" data-acceso>Editar perfil</button>
+</footer>
+
+<script src="perfil.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
